@@ -1,7 +1,4 @@
 {
-    // Use the system-installed Python environment as the default environment manager.
     "python-envs.defaultEnvManager": "ms-python.python:system",
-
-    // No Python projects are currently configured.
     "python-envs.pythonProjects": []
 }
