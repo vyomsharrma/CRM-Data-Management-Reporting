@@ -2,7 +2,7 @@ import sys
 import os
 import pandas as pd
 
-# Add the project root to the system path to allow importing from src
+# Add the project root to the system path to allow importing from source
 sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
 
 from src import ingestion, cleaning, enrichment, entity_resolution, pricing, metrics
