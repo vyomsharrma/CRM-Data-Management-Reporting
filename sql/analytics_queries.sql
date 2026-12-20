@@ -1,4 +1,4 @@
--- Query 1: Revenue by Segment and Region
+-- Query 1 : Revenue by Segment and Region
 -- Helps identify high-value geographic markets per business segment.
 SELECT 
     segment, 
